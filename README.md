@@ -20,6 +20,14 @@ curl -fsSL https://raw.githubusercontent.com/aoyamashou/goFinder-TUI/main/instal
 
 脚本会自动识别系统（macOS / Linux）与架构（`arm64` / `amd64`），从 GitHub Releases 下载最新版本的 `gf` 并安装到 `/usr/local/bin` 或 `~/.local/bin`。
 
+### 通过 Homebrew 安装
+
+```bash
+brew install aoyamashou/tap/gofinder-tui
+```
+
+来自[自用 tap](https://github.com/aoyamashou/homebrew-tap)，安装后命令名为 `gf`。Homebrew 6 起第三方 tap 需要信任，用上面的完整名安装时只信任这一项（[Tap Trust](https://docs.brew.sh/Tap-Trust)）。它与 homebrew-core 的 `gf`（GoFrame）命令同名，两者不能同时安装。
+
 ### 通过 Go 安装
 
 ```bash
